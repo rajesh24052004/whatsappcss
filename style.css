@@ -1,0 +1,122 @@
+.container{
+    border:  10px solid black;
+    border-radius: 5%;
+    width: 350px;
+    height: 600px;
+    margin-left: 600px;
+}
+.header{
+    /* border:  solid rgb(231, 0, 0); */
+    height: 60px;
+    width: 350px;
+    display: inline-block;
+    background-color: rgb(2, 154, 17);
+    border-radius: 3%;
+}
+.sheader1{
+    display: inline-block;
+    /* padding-top: 5px; */
+    padding-left: 20px;
+    padding-right: 10px;
+    font-size: 25px;
+    color: aliceblue;
+}
+h3{
+    /* padding-top: 5px; */
+    padding-left: 2px;
+    display: inline-block;
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+    padding-right: 15px;
+}
+.sheader2{
+    display: inline-block;
+    /* padding-top: 5px; */
+    padding-left: 30px;
+
+    font-size: 27px;
+    color: aliceblue;
+}
+.s1{
+    display: inline-block;
+    padding-left: 15px;
+    /* padding-right: 15px; */
+}
+.s2{
+    display: inline-block;
+    padding-left: 15px;
+}
+.s3{
+    display: inline-block;
+    padding-left: 12px;
+}
+.body{
+    /* border:  solid green; */
+    height: 500px;
+    overflow: scroll;
+    scrollbar-width: 0px;
+
+}
+.date1{
+    padding-top: 5px;
+}
+.content1{
+    margin-left: 10px;
+}
+.scontent1{
+    padding-left: 20px;
+}
+.scontent2{
+    padding-left: 220px;
+}
+.scontent3{
+    padding-left: 20px;
+}
+.scontent4{
+    padding-left: 220px;
+}
+.scontent5{
+    padding-left: 20px;
+}
+.scontent6{
+    padding-left: 220px;
+}
+span{
+    height: 20px;
+    margin-top: 20px;
+    margin-left: 130px;
+    background-color: rgb(238, 198, 124);
+    /* background-color: wheat; */
+    border: 7px solid rgb(238, 198, 124); 
+    border-radius: 10%;
+    top: 5px;
+    position: sticky;
+
+}
+.date3{
+    padding-top: 10px;
+}
+
+.footer{
+    /* border:  solid rgb(231, 0, 0); */
+    height: 40px;
+}
+.f1{
+    margin-left: 2px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: inline-block;
+    font-size: 23px;
+    padding-left: 10px;
+    padding-right: 5px;
+    background-color: rgb(224, 229, 233);
+    border-radius: 15%;
+}
+.f2{
+    display: inline-block;
+    font-size: 25px;
+    padding-left: 5px;
+    padding-right: 5px;
+    background-color: green;
+    border-radius: 49%;
+}
